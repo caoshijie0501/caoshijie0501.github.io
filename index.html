@@ -65,9 +65,9 @@
         <div>
             <h1>Shijie Cao (曹士杰)</h1>
             <p>
-                Senior Researcher @ System Group, Microsoft Research Asia<br>
+                Researcher @ <a href="https://mimo.xiaomi.com/" target="_blank">Xiaomi MiMo</a><br>
                 Email: caoshijie0501 [at] gmail [dot] com<br>
-                <a href="https://scholar.google.co.jp/citations?user=StqnQfsAAAAJ&hl=en">Google Scholar</a>
+                <a href="https://scholar.google.com/citations?user=StqnQfsAAAAJ&hl=en" target="_blank">Google Scholar</a>
             </p>
         </div>
     </div>
@@ -75,7 +75,7 @@
     <!-- About -->
     <h2>About Me</h2>
     <p>
-        I am a senior researcher at the System Group in Microsoft Research Asia. I received my Ph.D. degree in Computer Science from Harbin Institute of Technology (HIT) in 2021 through a joint-PhD program with MSRA. Prior to that, I earned my B.E. degree in Computer Science from HIT in 2016. From 2015 to 2021, I served as a long-term intern at MSRA's system area mentored by <a href="https://www.linkedin.com/in/ningyi-xu-a926a8b/" target="_blank">Dr. Ningyi Xu</a>, and <a href="https://www.linkedin.com/in/lintao-zhang/" target="_blank">Dr. Lintao Zhang</a>.
+        I am a researcher at <a href="https://mimo.xiaomi.com/" target="_blank">Xiaomi MiMo</a>. From 2021 to 2025, I was a senior researcher at the System Group in Microsoft Research Asia. I received my Ph.D. degree in Computer Science from Harbin Institute of Technology (HIT) in 2021 through a joint-PhD program with MSRA. Prior to that, I earned my B.E. degree in Computer Science from HIT in 2016. From 2015 to 2021, I served as a long-term intern at MSRA's system area mentored by <a href="https://www.linkedin.com/in/ningyi-xu-a926a8b/" target="_blank">Dr. Ningyi Xu</a>, and <a href="https://www.linkedin.com/in/lintao-zhang/" target="_blank">Dr. Lintao Zhang</a>.
     </p>
     <p>
         My research interests lie at the intersection of computer system/architecture and deep learning, including domain-specific architectures, software-hardware co-design, deep learning compression and acceleration. <strong>More recently, my research has been focused on model-chip codesign for LLMs, with specific emphasis on low-bit quantization and sparsity techniques, etc.</strong>
@@ -87,9 +87,12 @@
     <!-- News -->
     <h2>News</h2>
     <ul class="news">
+        <li><strong>2026/02</strong> We released a new paper <a href="https://www.arxiv.org/pdf/2602.03560" target="_blank">HySparse</a>, a hybrid sparse attention architecture that uses only a very small number of full attention layers to provide both important token selection and shared KV cache, while the remaining sparse attention layers directly reuse this information for efficient long-context modelling.</li>
+        <li><strong>2026/01</strong> <a href="https://arxiv.org/abs/2506.08889" target="_blank">SeerAttention-R</a> is accepted to <strong>ICLR 2026</strong>.</li>
+        <li><strong>2025/12</strong> We released <a href="https://arxiv.org/abs/2601.02780" target="_blank">MiMo-V2-Flash</a>, a Mixture-of-Experts (MoE) model with 309B total parameters and 15B active parameters, designed for fast, strong reasoning and agentic capabilities. MiMo-V2-Flash adopts a hybrid attention architecture that interleaves Sliding Window Attention (SWA) with global attention, using a 128-token sliding window under a 5:1 hybrid ratio.</li>
         <li><strong>2025/11</strong> <a href="https://arxiv.org/abs/2503.18773" target="_blank">BitDecoding</a> is accepted to <strong>HPCA 2026</strong>.</li>
         <li><strong>2025/09</strong> <a href="https://arxiv.org/abs/2410.13276" target="_blank">SeerAttention</a> is accepted to <strong>NeurIPS 2025</strong>.</li>
-        <li><strong>2025/07</strong> I am serving on the HPCA 2026 program committee.</li>
+        <li><strong>2025/07</strong> I am serving on the <strong>HPCA 2026</strong> program committee.</li>
         <li><strong>2025/06</strong> We released <a href="https://arxiv.org/abs/2506.08889" target="_blank">SeerAttention-R</a> [<a href="https://github.com/microsoft/SeerAttention" target="_blank">code</a>], a sparse attention framework aimed to improve the long decoding efficiency of reasoning models. With a lightweight plug-in gating, SeerAttention-R is flexible and can be easily integrated into existing pretrained model without modifying the original parameters. SeerAttention-R, trained on just 0.4B tokens, maintains near-lossless reasoning accuracy with 4K token budget in AIME benchmark under large sparse attention block sizes (64/128). AttnGate adaptors are available at <a href="https://huggingface.co/SeerAttention" target="_blank">Huggingface</a>.</li>
         <li><strong>2025/05</strong> <a href="https://arxiv.org/abs/2502.11880" target="_blank">bitnet.cpp</a> is accepted to <strong>ACL 2025</strong>.</li>
         <li><strong>2025/03</strong> <a href="https://arxiv.org/abs/2408.06003" target="_blank">LUT Tensor Core</a> is accepted to <strong>ISCA 2025</strong>.</li>
@@ -116,7 +119,7 @@
         <li>
             <strong>SeerAttention-R: Sparse Attention Adaptation for Long Reasoning.</strong><br>
             Yizhao Gao*, Shuming Guo*, <strong>Shijie Cao</strong>†, Yuqing Xia, Yu Cheng, Lei Wang, Lingxiao Ma, Yutao Sun, Tianzhu Ye, Li Dong, Hayden Kwok-Hay So, Yu Hua, Ting Cao, Fan Yang, Mao Yang.<br>
-            <em>Arxiv Preprint</em>
+            <em>ICLR 2026</em>
         </li>
         <li>
             <strong>LUT Tensor Core: Lookup Table Enables Efficient Low-bit LLM Inference.</strong><br>
@@ -141,7 +144,7 @@
         <li>
             <strong>SeerAttention: Learning Intrinsic Sparse Attention in Your LLMs.</strong><br>
             Yizhao Gao*, Zhichen Zeng*, Dayou Du*, <strong>Shijie Cao</strong>†, Peiyuan Zhou, Jiaxing Qi, Junjie Lai, Hayden Kwok-Hay So, Ting Cao, Fan Yang, Mao Yang.<br>
-            <em>Arxiv Preprint</em>
+            <em>NeurIPS 2025</em>
         </li>
         <li>
             <strong>BitDistiller: Unleashing the potential of sub-4-bit llms via self-distillation.</strong><br>
