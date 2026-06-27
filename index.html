@@ -78,7 +78,7 @@
         I am a researcher at <a href="https://mimo.xiaomi.com/" target="_blank">Xiaomi MiMo</a>. From 2021 to 2025, I was a senior researcher at the System Group in Microsoft Research Asia. I received my Ph.D. degree in Computer Science from Harbin Institute of Technology (HIT) in 2021 through a joint-PhD program with MSRA. Prior to that, I earned my B.E. degree in Computer Science from HIT in 2016. From 2015 to 2021, I served as a long-term intern at MSRA's system area mentored by <a href="https://www.linkedin.com/in/ningyi-xu-a926a8b/" target="_blank">Dr. Ningyi Xu</a>, and <a href="https://www.linkedin.com/in/lintao-zhang/" target="_blank">Dr. Lintao Zhang</a>.
     </p>
     <p>
-        My research interests lie at the intersection of computer system/architecture and deep learning, including domain-specific architectures, software-hardware co-design, deep learning compression and acceleration. <strong>More recently, my research has been focused on model-chip codesign for LLMs, with specific emphasis on low-bit quantization and sparsity techniques, etc.</strong>
+        My research interests lie at the intersection of computer system/architecture and deep learning, including domain-specific architectures, software-hardware co-design, deep learning compression and acceleration. <strong>More recently, my research has been focused on full-stack codesign for efficient LLM inference—spanning model architecture, inference optimization (low-bit quantization, sparse attention, speculative decoding, etc.), and hardware.</strong>
     </p>
     <p>
         <strong>I am actively seeking talents for both full-time positions and research internships throughout the year. Please feel free to contact me.</strong>
@@ -87,6 +87,7 @@
     <!-- News -->
     <h2>News</h2>
     <ul class="news">
+        <li><strong>2026/06</strong> We release <a href="https://mimo.xiaomi.com/blog/mimo-tilert-1000tps" target="_blank">MiMo-V2.5-Pro-UltraSpeed</a>, which achieves over 1000 tokens per second generation for a trillion-parameter model for the first time—on a single 8-GPU commodity node without custom hardware. <em>Inference speed is the new lever of intelligence.</em></li>
         <li><strong>2026/02</strong> We released a new paper <a href="https://www.arxiv.org/pdf/2602.03560" target="_blank">HySparse</a>, a hybrid sparse attention architecture that uses only a very small number of full attention layers to provide both important token selection and shared KV cache, while the remaining sparse attention layers directly reuse this information for efficient long-context modelling.</li>
         <li><strong>2026/01</strong> <a href="https://arxiv.org/abs/2506.08889" target="_blank">SeerAttention-R</a> is accepted to <strong>ICLR 2026</strong>.</li>
         <li><strong>2025/12</strong> We released <a href="https://arxiv.org/abs/2601.02780" target="_blank">MiMo-V2-Flash</a>, a Mixture-of-Experts (MoE) model with 309B total parameters and 15B active parameters, designed for fast, strong reasoning and agentic capabilities. MiMo-V2-Flash adopts a hybrid attention architecture that interleaves Sliding Window Attention (SWA) with global attention, using a 128-token sliding window under a 5:1 hybrid ratio.</li>
